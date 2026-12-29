@@ -1,0 +1,22 @@
+complaint,type
+where is my parcel,delivery
+i haven't received my order,delivery
+when will i receive my order,delivery
+can i change the delivery address,delivery 
+can the product be delivered soon,delivery
+
+i received damaged product,refund
+didnt receive the product as expected,refund
+this product doesnt fit me ,refund
+i received wrong item,refund
+money got deducted two times,refund
+
+cant login to my account,account
+it is showing wrong password,account
+i didnt receive the otp,account
+want to change my phone number,account
+
+fraud hua hai mere saath,human
+i will complain to police ,human
+i will take legal action on you ,human
+my account got hacked,human
